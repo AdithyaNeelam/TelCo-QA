@@ -1,0 +1,4 @@
+source,n,train,seen_label,seconds,accuracy
+Hugging Face: mounikaiiith/Telugu_Sentiment,7031,192,1,1.4323512,0.5393258427
+github.com/Ateeth/english-telugu-dataset,52,7171,1,3.2358583,0.5192307692
+twitter comments,140,7083,1,3.8753052,0.6285714286

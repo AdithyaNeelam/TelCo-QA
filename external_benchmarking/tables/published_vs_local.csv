@@ -1,0 +1,11 @@
+metric,source,published_setting,published_evidence,local_protocol,local_evidence,comparability
+M01,R01 IndicLID,Roman test FTR dimension 32,71.95% accuracy Table 6,451 English or Telugu tags with mixed routing,31.04% agreement,different models and units
+M01,R02 BiLSTM CRF,Telugu-English Twitter,99.32% accuracy Table 6,unavailable,NA,no original checkpoint run
+M02,R04 IndicXlit,Dakshina transliteration,15% improvement as reported,neural model unavailable,NA,lookup below is separate
+M02,R06 Dakshina,12 languages,lexicons and parallel sentences,exact training lexicon top-1 grouping,4 of 51 positive links recovered,adapted retrieval task
+M03,R07 CMI,English-Nepali corpus,Cavg 7.98,primary binary minority share,29.72,base only and different population
+M03,Guzman 2017,bilingual corpus analysis,M and I equations 2 and 5,primary record means,0.669 and 0.432,formula reproduction
+M04,Schelter 2018,Deequ dataset verification,completeness constraints,SQL and GX predicates,100% clean and 14.33% recall at nominal 10% native,independent execution engines
+M04,R10 Confident Learning,noisy labels,error identification,not evaluated,NA,distinct task
+M05,R13 distributional bias,135 Italian hospitals,6.98% vs 7.44% prevalence,uniform topic reference,60.29 overlap on existing labels,conceptual only
+M05,Joulin 2017,supervised text classification,task-specific benchmarks,local five-fold fastText,98.88% agreement,locally trained with same method family

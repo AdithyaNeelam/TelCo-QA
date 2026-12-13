@@ -1,0 +1,7 @@
+topic                                        Cricket & Sports  Education & Students  General  Movies & Entertainment  Multiple topics  Politics & Current Affairs  Technology & AI
+source                                                                                                                                                                            
+Hugging Face: mounikaiiith/Telugu_Sentiment               682                   746     3792                     758              160                         451              442
+github.com/Ateeth/english-telugu-dataset                    6                     9       27                       4                0                           2                4
+twitter comments                                           10                     6       81                      16                2                           4               21
+M05_holdout 3
+M05_holdout_predictions 7223

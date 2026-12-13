@@ -1,0 +1,8 @@
+M05_wordNB 7223
+M05_confusion_wordNB 7
+M05_charCNB 7223
+M05_confusion_charCNB 7
+M05_charLR 7223
+M05_confusion_charLR 7
+M05_classification 3
+M05_distribution 4

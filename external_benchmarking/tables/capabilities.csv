@@ -1,0 +1,11 @@
+method,language,script,unicode,transliteration_or_grouping,naturalness,availability,domain
+fastText LID and langid,language,no,no,no,no,no,no
+Indic FT,language,script labels,no,no,no,no,no
+V5 production,language,yes,yes,no,no,no,no
+Dakshina and ITRANS,no,conversion,no,conversion only,no,no,no
+phonetic and edit keys,no,no,no,grouping only,no,no,no
+CMI M I,no,no,no,no,mixing only,no,no
+GX and SQL,no,no,no,no,no,nulls,no
+topic classifiers,no,no,no,no,no,no,classification only
+TV overlap,no,no,no,no,no,no,reference fit
+TelCo production,yes,yes,yes,consistency,heuristic,yes,objective fit

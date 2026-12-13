@@ -1,0 +1,18 @@
+smoke fastText [('en', 'en', 0.24247202277183533), ('te', 'te', 0.9997779726982117)]
+smoke langid [('en', 'en', 0.16946150595865334), ('te', 'te', 1.0)]
+smoke IndicFT [('te', 'tel_Latn', 0.8947297930717468), ('te', 'tel_Telu', 0.9999808669090271)]
+smoke V5 [('te', 'tel_Latn', 0.8947297930717468), ('te', 'Unicode-Telugu-script-derived (not model prediction)', None)]
+M01_fastText 7223
+M01_langid 7223
+M01_sentences 2
+M01_segments 244
+M01_letter_fit 4
+M01_tokens_fastText 451
+M01_confusion_fastText 2
+M01_tokens_langid 451
+M01_confusion_langid 2
+M01_tokens_IndicFT 451
+M01_confusion_IndicFT 2
+M01_tokens_V5 451
+M01_confusion_V5 2
+M01_tokens 4

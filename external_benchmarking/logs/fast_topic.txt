@@ -1,0 +1,4 @@
+M05_fastText 7223
+M05_confusion_fastText 7
+M05_fastText_scores 1
+M05_fastText_distribution 1

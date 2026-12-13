@@ -1,0 +1,23 @@
+metric,system,implementation,status,source,release_or_commit,training_resource_or_task,local_unit,license_or_constraint,entry_point
+M01,fastText LID,ADAPTED,ran,https://fasttext.cc/docs/en/language-identification.html,lid.176.ftz via fasttext-community 0.11.9,176-language LID,whole sentence and token,CC BY-SA 3.0 model,language.py
+M01,langid.py,ADAPTED,ran,https://github.com/saffsd/langid.py,4153583eaeeadd88212a69ab5fa61a41283ae59b,embedded multilingual model,whole sentence and token,see upstream LICENSE,language.py
+M01,IndicLID FTN/FTR,ADAPTED,ran,https://github.com/AI4Bharat/IndicLID,e4bfe42923c5ad581ccb64ca9feb38c0cd572ba8 v1.0,Indic native and Roman LID,unit routing without BERT,MIT,language.py
+M01,TelCo V5,ADAPTED,ran,https://github.com/AdithyaNeelam/TelCo-QA,ba38d3b,V5 functions,one isolated token or segment,external Python 3.13 harness only,language.py
+M01,CLD3,UNAVAILABLE,not selected,https://github.com/google/cld3,archived,web LID,sentence,no validated Roman Telugu token protocol,none
+M02,Dakshina lookup,ADAPTED,ran,https://github.com/google-research-datasets/dakshina,v1.0,Telugu training lexicon,Roman token to ranked native strings,CC BY-SA 4.0,spelling.py
+M02,ITRANS,ADAPTED,ran,https://github.com/indic-transliteration/indic_transliteration_py,2.3.117,formal transliteration,lowercase token to Telugu,informal spelling outside formal scheme,spelling.py
+M02,Soundex and Metaphone,ADAPTED,ran,https://github.com/jamesturk/jellyfish,1.3.0,English phonetic keys,exact key families,no Telugu training,spelling.py
+M02,Edit80,ADAPTED,ran,https://github.com/rapidfuzz/RapidFuzz,3.14.7,normalized Levenshtein distance,connected components,transitive merges possible,spelling.py
+M02,IndicXlit,UNAVAILABLE,source inspected,https://github.com/AI4Bharat/IndicXlit,802803ee0afc7a8703815bb3eb79f99f061797a1,Aksharantar,neural decoding,Fairseq environment unavailable,none
+M03,CMI base,REIMPLEMENTED,ran,https://aclanthology.org/L16-1292/,R07,bilingual intensity,filtered token sequence,base measure only,mix.py
+M03,M-index,REIMPLEMENTED,ran,https://www.isca-archive.org/interspeech_2017/guzman17_interspeech.pdf,eq 2,language balance,record with fixed two-language alphabet,descriptive,mix.py
+M03,I-index,REIMPLEMENTED,ran,https://www.isca-archive.org/interspeech_2017/guzman17_interspeech.pdf,eq 5,adjacent switching,retained token sequence,descriptive,mix.py
+M04,GX,ADAPTED,ran,https://github.com/great-expectations/great_expectations,1.25.0,ColumnValuesNonNull pandas predicate,cell,underlying predicate without suite orchestration,missing.py
+M04,DuckDB SQL,ADAPTED,ran,https://github.com/duckdb/duckdb,2.0.1,SQL IS NULL completeness,nullable column,Deequ-like arithmetic only,missing.py
+M04,TelCo presence,ORIGINAL,ran,https://github.com/AdithyaNeelam/TelCo-QA,ba38d3b,is_missing_annotation,cell,no label audit,missing.py
+M04,Deequ,UNAVAILABLE,not selected,https://github.com/awslabs/deequ,PVLDB 2018,Spark completeness,column,Spark stack not configured,none
+M05,wordNB charCNB charLR,ADAPTED,ran,https://github.com/scikit-learn/scikit-learn,1.10.0,local supervised learning,seven topics per row,trained in fold only,topics.py
+M05,fastText,ADAPTED,ran,https://github.com/facebookresearch/fastText,fasttext-community 0.11.9,local supervised learning,seven topics per row,no pretrained topic checkpoint,fast_topic.py
+M05,entropy JSD HHI TV,REIMPLEMENTED,ran,https://github.com/scipy/scipy,1.18.1,distribution assessment,seven topic counts,uniform stress reference,topics.py
+M05,Yama-Indic,UNAVAILABLE,not executed,https://github.com/AdithyaNeelam/TelCo-QA,ba38d3b,generated labels,topic assignment,no verified local snapshot,none
+

@@ -1,0 +1,34 @@
+system,value,missing
+GX,None,True
+GX,'',False
+GX,'  ',False
+GX,'NA',False
+GX,'n/a',False
+GX,'NULL',False
+GX,'not annotated',False
+GX,0,False
+GX,False,False
+GX,'-',False
+GX,'unknown',False
+SQL,None,True
+SQL,'',False
+SQL,'  ',False
+SQL,'NA',False
+SQL,'n/a',False
+SQL,'NULL',False
+SQL,'not annotated',False
+SQL,0,False
+SQL,False,False
+SQL,'-',False
+SQL,'unknown',False
+TelCo,None,True
+TelCo,'',True
+TelCo,'  ',True
+TelCo,'NA',True
+TelCo,'n/a',True
+TelCo,'NULL',True
+TelCo,'not annotated',True
+TelCo,0,False
+TelCo,False,False
+TelCo,'-',False
+TelCo,'unknown',False

@@ -1,0 +1,14 @@
+metric,unit,external,external_result,TelCo_QA,TelCo_result,external_minus_TelCo,interpretation
+M01,451 token tags macro F1,IndicFT,0.47049,V5 adapter,0.46189,0.00860,common tokens not S1
+M01,451 token tags macro F1,langid,0.38386,V5 adapter,0.46189,-0.07803,zero Telugu predictions
+M01,451 token tags macro F1,fastText,0.38021,V5 adapter,0.46189,-0.08168,zero Telugu predictions
+M02,545 spelling links F1,Soundex,0.64179,V1 uses reviews,NA,NA,reference is internal to V1
+M02,conditional family entropy,Soundex,46.51,V1,19.60,NA,different supports
+M03,record means,CMI,29.72,M03,90.79,NA,intensity and naturalness differ
+M04,original cells %,GX and SQL,100,TelCo,100,0,same presence
+M04,10% native missing F1,GX and SQL,0.25061,TelCo,1,-0.74939,placeholder policy
+M04,10% standardized F1,GX and SQL,1,TelCo,1,0,same mask
+M05,uniform overlap points,wordNB,60.08,existing,60.29,-0.21,different label source
+M05,uniform overlap points,charCNB,60.73,existing,60.29,0.44,different label source
+M05,uniform overlap points,charLR,59.29,existing,60.29,-1.00,different label source
+M05,uniform overlap points,fastText,59.28,existing,60.29,-1.01,different label source

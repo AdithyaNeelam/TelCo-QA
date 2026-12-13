@@ -1,0 +1,2 @@
+system,n,coverage,seconds,accuracy,macro_precision,macro_recall,macro_F1,weighted_precision,weighted_recall,weighted_F1
+fastText,7223,1,10.902987,0.9887858231,0.9956869902,0.9806757541,0.9880654237,0.9889592442,0.9887858231,0.9887658135

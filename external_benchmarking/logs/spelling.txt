@@ -1,0 +1,16 @@
+Dakshina train 11f02287e0c7969d6f730b1df3d93a8e8fb43d418691622ad2289d2e6b578a9a
+M02_Dakshina 968
+M02_families_Dakshina 10
+M02_pairs_Dakshina 545
+M02_ITRANS 968
+M02_pairs_ITRANS 545
+M02_Metaphone 968
+M02_families_Metaphone 103
+M02_pairs_Metaphone 545
+M02_Soundex 968
+M02_families_Soundex 186
+M02_pairs_Soundex 545
+M02_Edit80 968
+M02_families_Edit80 77
+M02_pairs_Edit80 545
+M02_results 5

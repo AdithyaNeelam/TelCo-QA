@@ -1,0 +1,9 @@
+# Independent review protocol
+
+The local private/blind_sheet.csv holds 120 unique exact strings sampled without replacement using pandas random_state 42. Use a separate copy for each of at least two fluent Telugu–English readers. Import text literally. Hide the sealed key, source labels, model outputs and other readers' answers. Keep annotations local and restrict access to approved reviewers. Do not redistribute raw sentences.
+
+Judge conversational acceptability as written, allowing normal regional spelling, borrowing and monolingual text. Rate 1 for very unnatural or incomprehensible, 2 for major problems, 3 for understandable but awkward, 4 for minor issues and 5 for natural. Leave the score blank and document why if context prevents judgment. Independently choose Cricket & Sports, Education & Students, General, Movies & Entertainment, Multiple topics, Politics & Current Affairs or Technology & AI. Use Multiple topics for two distinct material themes, General for none of the specific themes, and a blank for genuinely undecidable cases.
+
+Lock responses before opening sealed_key.csv. Record coverage, ordinal weighted kappa and topic agreement. Retain disagreements and seek a third reader for adjudication. Compare mean ratings with the N and mixing columns by row using Spearman correlation, then Pearson as a sensitivity analysis. Use the same valid intersection per comparison. Never fill a missing human rating with an automated score. This sample targets unique texts, not repeated occurrence mass.
+
+For independent LID validation, separately annotate whitespace units in the first 32 secondary rows without seeing workbook tags. For family evaluation commission open-vocabulary review outside the candidate pool and collect acceptable Telugu-script renderings before estimating transliteration accuracy or character error. None of these human tasks has been completed.

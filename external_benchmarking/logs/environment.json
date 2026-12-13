@@ -1,0 +1,15 @@
+{
+  "ftn.bin": "ffadd99123b7a148e4c7de4f77fad8766f818793d37e16b15b847fea01a30805",
+  "ftr.bin": "b691f6c44ad1ba04e18d1d8c649ecd3f7f091075600c9d78f3ce5d6c930fa7bf",
+  "lid.176.ftz": "8f3472cfe8738a7b6099e8e999c3cbfae0dcd15696aac7d7738a8039db603e83",
+  "te.translit.sampled.train.tsv": "11f02287e0c7969d6f730b1df3d93a8e8fb43d418691622ad2289d2e6b578a9a",
+  "langid.py": "d9b9f1a251640c54d3df38df3ecafec11498c4e71118fb551c6d67b8f9576f89",
+  "transliteration_candidates_reviewed.csv": "685bc4b2d8fbecb7bd45f2559d009fee16b2b79a32e7227188383a4efeed0e59",
+  "TelCo-QA-Dataset.xlsx": "648793e885a3fa858274cde76c07343779e57e259b81224783dcb2e527903316",
+  "TelCo-QA-Dataset(2).xlsx": "fdd7232660c5aa2a7bf9ce578fbd6e337ba3ba2fb9b05abcb24c1b57e9175476",
+  "records.csv": "14a6d37328876dbaea01f4f41e1a7e5754f96e9c78cc26b6c5a05f5a079d32fd",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.15",
+  "cpu": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "commit": "ba38d3be06458e4cf138f917065ffb54cb36f5df"
+}

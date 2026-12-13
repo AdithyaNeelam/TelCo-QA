@@ -1,0 +1,11 @@
+private/
+assets/
+__pycache__/
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.bin
+*.ftz
+*.zip
