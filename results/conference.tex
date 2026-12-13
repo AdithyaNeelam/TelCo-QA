@@ -1,0 +1,23 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{graphicx,booktabs,url}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{3em}
+\title{TelCo-QA: Evidence and Limitations in Telugu--English Dataset Assessment}
+\author{TelCo-QA project}
+\date{13 December 2026}
+\begin{document}
+\maketitle
+\section{Results and discussion}
+We examined two Telugu--English workbooks (7,223 and 19,868 records). The primary sheet contained sentiment and topic values in every row. General accounted for 53.99\% of topics. Under a diagnostic uniform reference over seven classes, distribution overlap was 60.29. Changing the objective to a 25\% minimum for sports yielded 38.65. These objectives quantify different intended uses \cite{R13,R14,R15}.
+
+Reviewed spelling consistency was 19.60 across 23 families covering 9,191 occurrences. The score depends on normalized spelling entropy within reviewed families, whereas transliteration studies evaluate predictions against reference strings \cite{R04,R05,R06}. In 545 selected binary decisions, phonetic matching had higher precision than edit similarity at 0.80 (.968 versus .508), but lower recall (.588 versus .647). Candidate selection and shared tokens restrict these results to the reviewed pool.
+
+Naturalness averaged 90.79 on the primary sheet and 82.35 on the secondary sheet. The primary mean was 98.01 when only one language was recognized. The two-language intensity proxy correlated negatively with naturalness (Spearman $-$.363), consistent with their different definitions \cite{R07,R08,R09}. Independent human ratings are needed. Likewise, complete fields do not establish label correctness \cite{R10,R11,R12}.
+
+Both primary script compatibility and Unicode validity reached 100\%. The IndicLID worker was unavailable, leaving language fit unresolved \cite{R01,R02,R03}. The four usable components contributed 61.28 points with 10\% weight outstanding. MQS therefore remains null with completion bounds of 61.28--71.28. This separation of known evidence, coverage and unresolved weight preserves information that a single renormalized score would conceal.
+
+
+\input{comparison.tex}
+\small\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

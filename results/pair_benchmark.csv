@@ -1,0 +1,10 @@
+subset,rule,n,tp,fp,fn,precision,recall,F1,exampleFP,exampleFN
+all,edit,545,33,32,18,0.50769231,0.64705882,0.56896552,cheyyalee cheyyalem,baagundi bagundhi
+all,phonetic,545,30,1,21,0.96774194,0.58823529,0.73170732,anni ani,cheyyali cheyyalee
+all,both,545,25,0,26,1,0.49019608,0.65789474,,baagundi bagundhi
+min_freq_lt10,edit,44,5,3,2,0.625,0.71428571,0.66666667,kanipisthundi anipisthundhi,anipisthundhi anipistondi
+min_freq_lt10,phonetic,44,3,0,4,1,0.42857143,0.6,,anipisthondi anipisthundhi
+min_freq_lt10,both,44,3,0,4,1,0.42857143,0.6,,anipisthondi anipisthundhi
+english_signal,edit,72,0,0,0,,,,,
+english_signal,phonetic,72,0,0,0,,,,,
+english_signal,both,72,0,0,0,,,,,

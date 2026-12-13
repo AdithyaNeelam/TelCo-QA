@@ -1,0 +1,6 @@
+metric,status,version,score,effective_weight,contribution
+M01,blocked,V5,,0.1,
+M02,evaluated,7c40028,19.6,0.15,2.94
+M03,evaluated,V1,90.79,0.3,27.237
+M04,evaluated,02aface,100,0.1,10
+M05,evaluated,3.1B,60.291529,0.35,21.102035

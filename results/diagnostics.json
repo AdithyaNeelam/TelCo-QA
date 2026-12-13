@@ -1,0 +1,112 @@
+{
+  "primary": {
+    "letters": {
+      "Latin": 433351,
+      "Telugu": 41828
+    },
+    "unicode": {
+      "unicode_validity_pct": 100.0,
+      "invalid_unicode_char_count": 0,
+      "control_char_count": 0,
+      "surrogate_char_count": 0,
+      "private_use_char_count": 0,
+      "unassigned_char_count": 0,
+      "replacement_char_count": 0
+    },
+    "unique_text": 6421,
+    "records": {
+      "Latin": 6056,
+      "Telugu": 1028,
+      "MixedScript": 139
+    },
+    "tiers": {
+      "High": 6898,
+      "Medium": 325
+    },
+    "unknown": 18372,
+    "zeroCMI": 1268,
+    "zeroCMImean": 98.00976340694007,
+    "mixedMean": 89.25055760833052,
+    "lowest": 7195,
+    "highest": 3
+  },
+  "secondary": {
+    "letters": {
+      "Latin": 1796379,
+      "Telugu": 3639,
+      "Kannada": 48,
+      "Cyrillic": 395,
+      "Mathematical": 478,
+      "Cjk": 653,
+      "Hiragana": 3,
+      "Katakana": 3,
+      "Devanagari": 7,
+      "Ethiopic": 26,
+      "Tamil": 60,
+      "Hangul": 4,
+      "Malayalam": 6,
+      "Planck": 2
+    },
+    "unicode": {
+      "unicode_validity_pct": 100.0,
+      "invalid_unicode_char_count": 0,
+      "control_char_count": 0,
+      "surrogate_char_count": 0,
+      "private_use_char_count": 0,
+      "unassigned_char_count": 0,
+      "replacement_char_count": 0
+    },
+    "unique_text": 19724,
+    "records": {
+      "Latin": 19724,
+      "MixedScript": 136,
+      "Mathematical": 8
+    },
+    "tiers": {
+      "High": 14100,
+      "Medium": 5669,
+      "Low": 99
+    },
+    "unknown": 235541,
+    "zeroCMI": 10780,
+    "zeroCMImean": 83.60653525046382,
+    "mixedMean": 81.15139517896276,
+    "lowest": 5241,
+    "highest": 1335
+  },
+  "overlap_exact": 0,
+  "sources": {
+    "Hugging Face: mounikaiiith/Telugu_Sentiment": 7031,
+    "twitter comments": 140,
+    "github.com/Ateeth/english-telugu-dataset": 52
+  },
+  "roman": [
+    72652,
+    968
+  ],
+  "controls": {
+    "good movie today": 100.0,
+    "nenu good nenu good": 80.0,
+    "good good good good": 80.0,
+    "nenu movie chala good": 80.0,
+    "good movie nenu chala": 100.0
+  },
+  "missing": {
+    "None": true,
+    "''": true,
+    "' '": true,
+    "'NA'": true,
+    "'unknown'": false,
+    "'-'": false,
+    "0": false,
+    "False": false,
+    "[]": true
+  },
+  "entropy_nats": 1.4725783398439358,
+  "cyclic_fit": 63.72302762999149,
+  "runtime": [
+    "Windows-11-10.0.26300-SP0",
+    "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+    "3.13.15"
+  ]
+}

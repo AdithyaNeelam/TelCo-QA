@@ -1,0 +1,605 @@
+{
+  "schema_version": 1,
+  "run_id": "490e6122dd3f40d198d6a886b20f40e2",
+  "started": "2026-12-13T12:12:20.536028+00:00",
+  "dataset": {
+    "name": "TelCo-QA-Dataset(2).xlsx",
+    "sha256": "fdd7232660c5aa2a7bf9ce578fbd6e337ba3ba2fb9b05abcb24c1b57e9175476",
+    "sheet": "Dataset",
+    "rows": 19868,
+    "columns": [
+      "sentiment",
+      "text",
+      "language_codes",
+      "word_count",
+      "language_code_count",
+      "count_match"
+    ],
+    "profile": {
+      "total_records": 19868,
+      "columns": [
+        "sentiment",
+        "text",
+        "language_codes",
+        "word_count",
+        "language_code_count",
+        "count_match"
+      ],
+      "column_count": 6,
+      "text_column": "text",
+      "empty_text_count": 0,
+      "valid_text_count": 19868,
+      "unique_nonblank_text_count": 19724,
+      "duplicate_text_count": 144,
+      "duplicate_rate": 0.007247835715723777,
+      "suggestions": {
+        "text": [
+          "text"
+        ],
+        "source_id": [],
+        "script": [],
+        "annotations": [
+          "sentiment"
+        ],
+        "domain": []
+      }
+    }
+  },
+  "runtime": {
+    "python": "3.13.15",
+    "pandas": "2.3.3",
+    "numpy": "2.5.3",
+    "openpyxl": "3.1.5",
+    "scikit-learn": "1.10.0",
+    "wordfreq": "3.1.1",
+    "rapidfuzz": "3.14.7"
+  },
+  "config": {
+    "text": "text",
+    "source_id": "id",
+    "script": "script",
+    "annotations": [
+      "sentiment"
+    ],
+    "domain": null,
+    "target": null,
+    "review": null,
+    "model_limit": 32,
+    "indic_python": null,
+    "ftn": null,
+    "ftr": null,
+    "yama_path": null,
+    "domain_mode": null,
+    "m02_version": "auto",
+    "m02_limit": 0,
+    "m02_batch_size": 32,
+    "full": false
+  },
+  "selected": [
+    "M03",
+    "M04"
+  ],
+  "results": {
+    "M03": {
+      "metric": "M03",
+      "method": "Code-mix naturalness",
+      "version": "V1",
+      "status": "evaluated",
+      "measurements": {
+        "naturalness": {
+          "value": 82.35,
+          "unit": "percent",
+          "denominator": 19868,
+          "population": "nonblank records"
+        },
+        "language_identification_coverage": {
+          "value": 30.69,
+          "unit": "percent",
+          "denominator": 19868,
+          "population": "nonblank records"
+        },
+        "switching_stability": {
+          "value": 97.11,
+          "unit": "percent",
+          "denominator": 19868,
+          "population": "nonblank records"
+        },
+        "script_compatibility": {
+          "value": 100.0,
+          "unit": "percent",
+          "denominator": 19868,
+          "population": "nonblank records"
+        },
+        "repetition": {
+          "value": 99.71,
+          "unit": "percent",
+          "denominator": 19868,
+          "population": "nonblank records"
+        },
+        "text_structure": {
+          "value": 84.21,
+          "unit": "percent",
+          "denominator": 19868,
+          "population": "nonblank records"
+        }
+      },
+      "coverage": {
+        "input_rows": 19868,
+        "evaluated_rows": 19868,
+        "empty_rows": 0
+      },
+      "warnings": [],
+      "details": {
+        "metric": "Code-Mix Naturalness",
+        "version": "V1",
+        "overall_score": 82.35,
+        "quality_tier": "High",
+        "total_records": 19868,
+        "evaluated_records": 19868,
+        "empty_records": 0,
+        "component_scores": {
+          "language_identification_coverage": 30.69,
+          "switching_stability": 97.11,
+          "script_compatibility": 100.0,
+          "repetition": 99.71,
+          "text_structure": 84.21
+        },
+        "component_weights": {
+          "language_identification_coverage": 0.2,
+          "switching_stability": 0.2,
+          "script_compatibility": 0.2,
+          "repetition": 0.2,
+          "text_structure": 0.2
+        },
+        "quality_tier_distribution": {
+          "High": 14100,
+          "Medium": 5669,
+          "Low": 99,
+          "Not Evaluated": 0
+        },
+        "language_statistics": {
+          "identified_telugu_tokens": 45622,
+          "identified_english_tokens": 54909,
+          "unknown_tokens": 235541,
+          "ambiguous_tokens": 55
+        },
+        "top_unrecognized_words": [
+          {
+            "word": "bro",
+            "frequency": 3342
+          },
+          {
+            "word": "anna",
+            "frequency": 2101
+          },
+          {
+            "word": "ra",
+            "frequency": 1890
+          },
+          {
+            "word": "pani",
+            "frequency": 1046
+          },
+          {
+            "word": "video",
+            "frequency": 937
+          },
+          {
+            "word": "movies",
+            "frequency": 853
+          },
+          {
+            "word": "s",
+            "frequency": 822
+          },
+          {
+            "word": "telugu",
+            "frequency": 781
+          },
+          {
+            "word": "cinema",
+            "frequency": 767
+          },
+          {
+            "word": "thyview",
+            "frequency": 757
+          },
+          {
+            "word": "u",
+            "frequency": 688
+          },
+          {
+            "word": "chillar",
+            "frequency": 652
+          },
+          {
+            "word": "ne",
+            "frequency": 615
+          },
+          {
+            "word": "e",
+            "frequency": 570
+          },
+          {
+            "word": "lu",
+            "frequency": 528
+          },
+          {
+            "word": "super",
+            "frequency": 516
+          },
+          {
+            "word": "siggu",
+            "frequency": 496
+          },
+          {
+            "word": "waiting",
+            "frequency": 484
+          },
+          {
+            "word": "malli",
+            "frequency": 480
+          },
+          {
+            "word": "sir",
+            "frequency": 476
+          },
+          {
+            "word": "reply",
+            "frequency": 466
+          },
+          {
+            "word": "hero",
+            "frequency": 466
+          },
+          {
+            "word": "fan",
+            "frequency": 455
+          },
+          {
+            "word": "chesi",
+            "frequency": 454
+          },
+          {
+            "word": "n't",
+            "frequency": 437
+          },
+          {
+            "word": "kada",
+            "frequency": 437
+          },
+          {
+            "word": "mari",
+            "frequency": 432
+          },
+          {
+            "word": "pawankalyan",
+            "frequency": 426
+          },
+          {
+            "word": "watch",
+            "frequency": 422
+          },
+          {
+            "word": "babu",
+            "frequency": 416
+          }
+        ],
+        "method": "Equal-weight heuristic evaluation using language identification coverage, switching stability, script compatibility, repetition and text structure.",
+        "monolingual_policy": "Monolingual Telugu and English sentences are eligible for high scores. Bilingual composition is not mandatory.",
+        "language_identification_note": "Telugu script is identified using Unicode. Romanized Telugu and English are identified using explicit word lexicons. Unknown and ambiguous words are reported separately.",
+        "limitations": [
+          "This is a heuristic evaluation, not a human-validated measure of linguistic naturalness.",
+          "Romanized Telugu and English vocabulary coverage is incomplete.",
+          "Semantic coherence and grammatical correctness are not directly evaluated.",
+          "Switching stability is a simplified indicator and does not establish whether a language switch is linguistically natural.",
+          "Script compatibility evaluates mixed-script characters within individual whitespace-delimited tokens, not language switching between words.",
+          "Component weights and quality-tier thresholds are provisional design choices."
+        ]
+      },
+      "reports": [
+        "M03/records.csv"
+      ]
+    },
+    "M04": {
+      "metric": "M04",
+      "method": "Annotation availability",
+      "version": "02aface",
+      "status": "evaluated",
+      "measurements": {
+        "availability": {
+          "value": 100.0,
+          "unit": "percent",
+          "denominator": 1,
+          "population": "annotation columns"
+        }
+      },
+      "coverage": {
+        "input_rows": 19868,
+        "evaluated_rows": 19868,
+        "columns": 1,
+        "complete_rows": 19868
+      },
+      "warnings": [],
+      "details": {
+        "metric": "Metric 04 - Annotation Availability",
+        "status": "Evaluated",
+        "total_records": 19868,
+        "annotation_column_count": 1,
+        "annotation_columns": [
+          "sentiment"
+        ],
+        "overall_score": 100.0,
+        "quality_tier": "High",
+        "records_with_any_annotation": 19868,
+        "records_with_all_annotations": 19868,
+        "records_without_any_annotation": 0,
+        "column_availability": {
+          "sentiment": 100.0
+        },
+        "scoring_method": "Equal-weighted mean of annotation column availability percentages.",
+        "thresholds": {
+          "high": 90.0,
+          "medium": 60.0
+        }
+      },
+      "reports": [
+        "M04/columns.csv",
+        "M04/records.csv"
+      ]
+    }
+  },
+  "status": "complete",
+  "record_index": "records.csv",
+  "finished": "2026-12-13T12:12:24.269295+00:00",
+  "master_score": {
+    "state": "partial",
+    "mqs": null,
+    "known_points": 34.705,
+    "weight_coverage": 0.4,
+    "unresolved_weight": 0.6,
+    "completion_range": [
+      34.705,
+      94.705
+    ],
+    "components": {
+      "M01": {
+        "status": "omitted",
+        "version": null,
+        "score": null,
+        "effective_weight": 0.1,
+        "contribution": null,
+        "flags": [],
+        "coverage": {},
+        "warnings": [],
+        "measurements": {},
+        "provenance": {},
+        "reason": "Omitted from evaluation"
+      },
+      "M02": {
+        "status": "omitted",
+        "version": null,
+        "score": null,
+        "effective_weight": 0.15,
+        "contribution": null,
+        "flags": [],
+        "coverage": {},
+        "warnings": [],
+        "measurements": {},
+        "provenance": {
+          "method": null
+        },
+        "reason": "Omitted from evaluation"
+      },
+      "M03": {
+        "status": "evaluated",
+        "version": "V1",
+        "score": 82.35,
+        "effective_weight": 0.3,
+        "contribution": 24.705,
+        "flags": [],
+        "coverage": {
+          "input_rows": 19868,
+          "evaluated_rows": 19868,
+          "empty_rows": 0
+        },
+        "warnings": [],
+        "measurements": {
+          "naturalness": {
+            "value": 82.35,
+            "unit": "percent",
+            "denominator": 19868,
+            "population": "nonblank records"
+          },
+          "language_identification_coverage": {
+            "value": 30.69,
+            "unit": "percent",
+            "denominator": 19868,
+            "population": "nonblank records"
+          },
+          "switching_stability": {
+            "value": 97.11,
+            "unit": "percent",
+            "denominator": 19868,
+            "population": "nonblank records"
+          },
+          "script_compatibility": {
+            "value": 100.0,
+            "unit": "percent",
+            "denominator": 19868,
+            "population": "nonblank records"
+          },
+          "repetition": {
+            "value": 99.71,
+            "unit": "percent",
+            "denominator": 19868,
+            "population": "nonblank records"
+          },
+          "text_structure": {
+            "value": 84.21,
+            "unit": "percent",
+            "denominator": 19868,
+            "population": "nonblank records"
+          }
+        },
+        "provenance": {
+          "limitations": [
+            "This is a heuristic evaluation, not a human-validated measure of linguistic naturalness.",
+            "Romanized Telugu and English vocabulary coverage is incomplete.",
+            "Semantic coherence and grammatical correctness are not directly evaluated.",
+            "Switching stability is a simplified indicator and does not establish whether a language switch is linguistically natural.",
+            "Script compatibility evaluates mixed-script characters within individual whitespace-delimited tokens, not language switching between words.",
+            "Component weights and quality-tier thresholds are provisional design choices."
+          ]
+        },
+        "denominator": 19868
+      },
+      "M04": {
+        "status": "evaluated",
+        "version": "02aface",
+        "score": 100.0,
+        "effective_weight": 0.1,
+        "contribution": 10.0,
+        "flags": [],
+        "coverage": {
+          "input_rows": 19868,
+          "evaluated_rows": 19868,
+          "columns": 1,
+          "complete_rows": 19868
+        },
+        "warnings": [],
+        "measurements": {
+          "availability": {
+            "value": 100.0,
+            "unit": "percent",
+            "denominator": 1,
+            "population": "annotation columns"
+          }
+        },
+        "provenance": {
+          "annotation_columns": [
+            "sentiment"
+          ]
+        },
+        "denominator": 1
+      },
+      "M05": {
+        "status": "omitted",
+        "version": null,
+        "score": null,
+        "effective_weight": 0.35,
+        "contribution": null,
+        "flags": [],
+        "coverage": {},
+        "warnings": [],
+        "measurements": {},
+        "provenance": {},
+        "reason": "Omitted from evaluation"
+      }
+    },
+    "mode": "exploratory",
+    "run_id": "490e6122dd3f40d198d6a886b20f40e2",
+    "scoring_policy": "exploratory-conditional-v1",
+    "dataset": {
+      "name": "TelCo-QA-Dataset(2).xlsx",
+      "sha256": "fdd7232660c5aa2a7bf9ce578fbd6e337ba3ba2fb9b05abcb24c1b57e9175476",
+      "sheet": "Dataset",
+      "rows": 19868,
+      "columns": [
+        "sentiment",
+        "text",
+        "language_codes",
+        "word_count",
+        "language_code_count",
+        "count_match"
+      ],
+      "profile": {
+        "total_records": 19868,
+        "columns": [
+          "sentiment",
+          "text",
+          "language_codes",
+          "word_count",
+          "language_code_count",
+          "count_match"
+        ],
+        "column_count": 6,
+        "text_column": "text",
+        "empty_text_count": 0,
+        "valid_text_count": 19868,
+        "unique_nonblank_text_count": 19724,
+        "duplicate_text_count": 144,
+        "duplicate_rate": 0.007247835715723777,
+        "suggestions": {
+          "text": [
+            "text"
+          ],
+          "source_id": [],
+          "script": [],
+          "annotations": [
+            "sentiment"
+          ],
+          "domain": []
+        }
+      }
+    },
+    "config": {
+      "text": "text",
+      "source_id": "id",
+      "script": "script",
+      "annotations": [
+        "sentiment"
+      ],
+      "domain": null,
+      "target": null,
+      "review": null,
+      "model_limit": 32,
+      "indic_python": null,
+      "ftn": null,
+      "ftr": null,
+      "yama_path": null,
+      "domain_mode": null,
+      "m02_version": "auto",
+      "m02_limit": 0,
+      "m02_batch_size": 32,
+      "full": false
+    },
+    "runtime": {
+      "python": "3.13.15",
+      "pandas": "2.3.3",
+      "numpy": "2.5.3",
+      "openpyxl": "3.1.5",
+      "scikit-learn": "1.10.0",
+      "wordfreq": "3.1.1",
+      "rapidfuzz": "3.14.7"
+    },
+    "specification": "docs/MASTER_SCORE_SPECIFICATION.md",
+    "profile": {
+      "rubric_version": "0.1",
+      "weights": {
+        "M01": 10,
+        "M02": 15,
+        "M03": 30,
+        "M04": 10,
+        "M05": 35
+      },
+      "exclusions": {},
+      "evidence": {},
+      "domain": {}
+    },
+    "profile_id": "c64da1e804cc4706ed7571253bc07c1aceac9e2da6a97a77d20b211b38b15407",
+    "conflicting_exclusions": [],
+    "applicable": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05"
+    ],
+    "unresolved": [
+      "M01",
+      "M02",
+      "M05"
+    ]
+  }
+}

@@ -1,0 +1,944 @@
+{
+  "schema_version": 1,
+  "run_id": "c2ecb25002704cd5b0c15d766837817a",
+  "started": "2026-12-13T12:12:07.059592+00:00",
+  "dataset": {
+    "name": "TelCo-QA-Dataset.xlsx",
+    "sha256": "648793e885a3fa858274cde76c07343779e57e259b81224783dcb2e527903316",
+    "sheet": "Sheet1",
+    "rows": 7223,
+    "columns": [
+      "id",
+      "text",
+      "sentiment",
+      "source",
+      "topic",
+      "script"
+    ],
+    "profile": {
+      "total_records": 7223,
+      "columns": [
+        "id",
+        "text",
+        "sentiment",
+        "source",
+        "topic",
+        "script"
+      ],
+      "column_count": 6,
+      "text_column": "text",
+      "empty_text_count": 0,
+      "valid_text_count": 7223,
+      "unique_nonblank_text_count": 6421,
+      "duplicate_text_count": 802,
+      "duplicate_rate": 0.11103419631731967,
+      "suggestions": {
+        "text": [
+          "text"
+        ],
+        "source_id": [
+          "id"
+        ],
+        "script": [
+          "script"
+        ],
+        "annotations": [
+          "sentiment",
+          "topic"
+        ],
+        "domain": [
+          "topic"
+        ]
+      }
+    }
+  },
+  "runtime": {
+    "python": "3.13.15",
+    "pandas": "2.3.3",
+    "numpy": "2.5.3",
+    "openpyxl": "3.1.5",
+    "scikit-learn": "1.10.0",
+    "wordfreq": "3.1.1",
+    "rapidfuzz": "3.14.7"
+  },
+  "config": {
+    "text": "text",
+    "source_id": "id",
+    "script": "script",
+    "annotations": [
+      "sentiment",
+      "topic"
+    ],
+    "domain": "topic",
+    "target": null,
+    "review": "transliteration_candidates_reviewed.csv",
+    "model_limit": 32,
+    "indic_python": null,
+    "ftn": null,
+    "ftr": null,
+    "yama_path": null,
+    "domain_mode": "existing",
+    "m02_version": "v1",
+    "m02_limit": 0,
+    "m02_batch_size": 32,
+    "full": false
+  },
+  "selected": [
+    "M04",
+    "M03",
+    "M02",
+    "M01",
+    "M05"
+  ],
+  "results": {
+    "M04": {
+      "metric": "M04",
+      "method": "Annotation availability",
+      "version": "02aface",
+      "status": "evaluated",
+      "measurements": {
+        "availability": {
+          "value": 100.0,
+          "unit": "percent",
+          "denominator": 2,
+          "population": "annotation columns"
+        }
+      },
+      "coverage": {
+        "input_rows": 7223,
+        "evaluated_rows": 7223,
+        "columns": 2,
+        "complete_rows": 7223
+      },
+      "warnings": [],
+      "details": {
+        "metric": "Metric 04 - Annotation Availability",
+        "status": "Evaluated",
+        "total_records": 7223,
+        "annotation_column_count": 2,
+        "annotation_columns": [
+          "sentiment",
+          "topic"
+        ],
+        "overall_score": 100.0,
+        "quality_tier": "High",
+        "records_with_any_annotation": 7223,
+        "records_with_all_annotations": 7223,
+        "records_without_any_annotation": 0,
+        "column_availability": {
+          "sentiment": 100.0,
+          "topic": 100.0
+        },
+        "scoring_method": "Equal-weighted mean of annotation column availability percentages.",
+        "thresholds": {
+          "high": 90.0,
+          "medium": 60.0
+        }
+      },
+      "reports": [
+        "M04/columns.csv",
+        "M04/records.csv"
+      ]
+    },
+    "M03": {
+      "metric": "M03",
+      "method": "Code-mix naturalness",
+      "version": "V1",
+      "status": "evaluated",
+      "measurements": {
+        "naturalness": {
+          "value": 90.79,
+          "unit": "percent",
+          "denominator": 7223,
+          "population": "nonblank records"
+        },
+        "language_identification_coverage": {
+          "value": 77.02,
+          "unit": "percent",
+          "denominator": 7223,
+          "population": "nonblank records"
+        },
+        "switching_stability": {
+          "value": 77.17,
+          "unit": "percent",
+          "denominator": 7223,
+          "population": "nonblank records"
+        },
+        "script_compatibility": {
+          "value": 99.99,
+          "unit": "percent",
+          "denominator": 7223,
+          "population": "nonblank records"
+        },
+        "repetition": {
+          "value": 99.98,
+          "unit": "percent",
+          "denominator": 7223,
+          "population": "nonblank records"
+        },
+        "text_structure": {
+          "value": 99.77,
+          "unit": "percent",
+          "denominator": 7223,
+          "population": "nonblank records"
+        }
+      },
+      "coverage": {
+        "input_rows": 7223,
+        "evaluated_rows": 7223,
+        "empty_rows": 0
+      },
+      "warnings": [],
+      "details": {
+        "metric": "Code-Mix Naturalness",
+        "version": "V1",
+        "overall_score": 90.79,
+        "quality_tier": "High",
+        "total_records": 7223,
+        "evaluated_records": 7223,
+        "empty_records": 0,
+        "component_scores": {
+          "language_identification_coverage": 77.02,
+          "switching_stability": 77.17,
+          "script_compatibility": 99.99,
+          "repetition": 99.98,
+          "text_structure": 99.77
+        },
+        "component_weights": {
+          "language_identification_coverage": 0.2,
+          "switching_stability": 0.2,
+          "script_compatibility": 0.2,
+          "repetition": 0.2,
+          "text_structure": 0.2
+        },
+        "quality_tier_distribution": {
+          "High": 6898,
+          "Medium": 325,
+          "Low": 0,
+          "Not Evaluated": 0
+        },
+        "language_statistics": {
+          "identified_telugu_tokens": 42996,
+          "identified_english_tokens": 22647,
+          "unknown_tokens": 18372,
+          "ambiguous_tokens": 499
+        },
+        "top_unrecognized_words": [
+          {
+            "word": "propositiveal",
+            "frequency": 141
+          },
+          {
+            "word": "audience",
+            "frequency": 106
+          },
+          {
+            "word": "discussion",
+            "frequency": 106
+          },
+          {
+            "word": "lead",
+            "frequency": 106
+          },
+          {
+            "word": "icharu",
+            "frequency": 105
+          },
+          {
+            "word": "raledu",
+            "frequency": 105
+          },
+          {
+            "word": "tool",
+            "frequency": 105
+          },
+          {
+            "word": "matter",
+            "frequency": 97
+          },
+          {
+            "word": "documentation",
+            "frequency": 94
+          },
+          {
+            "word": "lab",
+            "frequency": 94
+          },
+          {
+            "word": "local",
+            "frequency": 92
+          },
+          {
+            "word": "confidence",
+            "frequency": 92
+          },
+          {
+            "word": "half",
+            "frequency": 91
+          },
+          {
+            "word": "internship",
+            "frequency": 90
+          },
+          {
+            "word": "avvadam",
+            "frequency": 90
+          },
+          {
+            "word": "kanna",
+            "frequency": 87
+          },
+          {
+            "word": "ayyayi",
+            "frequency": 86
+          },
+          {
+            "word": "correct",
+            "frequency": 85
+          },
+          {
+            "word": "practical",
+            "frequency": 85
+          },
+          {
+            "word": "leaders",
+            "frequency": 85
+          },
+          {
+            "word": "series",
+            "frequency": 84
+          },
+          {
+            "word": "theatre",
+            "frequency": 83
+          },
+          {
+            "word": "miss",
+            "frequency": 82
+          },
+          {
+            "word": "clarity",
+            "frequency": 82
+          },
+          {
+            "word": "overs",
+            "frequency": 81
+          },
+          {
+            "word": "library",
+            "frequency": 80
+          },
+          {
+            "word": "timings",
+            "frequency": 80
+          },
+          {
+            "word": "exams",
+            "frequency": 80
+          },
+          {
+            "word": "extend",
+            "frequency": 80
+          },
+          {
+            "word": "ila",
+            "frequency": 79
+          }
+        ],
+        "method": "Equal-weight heuristic evaluation using language identification coverage, switching stability, script compatibility, repetition and text structure.",
+        "monolingual_policy": "Monolingual Telugu and English sentences are eligible for high scores. Bilingual composition is not mandatory.",
+        "language_identification_note": "Telugu script is identified using Unicode. Romanized Telugu and English are identified using explicit word lexicons. Unknown and ambiguous words are reported separately.",
+        "limitations": [
+          "This is a heuristic evaluation, not a human-validated measure of linguistic naturalness.",
+          "Romanized Telugu and English vocabulary coverage is incomplete.",
+          "Semantic coherence and grammatical correctness are not directly evaluated.",
+          "Switching stability is a simplified indicator and does not establish whether a language switch is linguistically natural.",
+          "Script compatibility evaluates mixed-script characters within individual whitespace-delimited tokens, not language switching between words.",
+          "Component weights and quality-tier thresholds are provisional design choices."
+        ]
+      },
+      "reports": [
+        "M03/records.csv"
+      ]
+    },
+    "M02": {
+      "metric": "M02",
+      "method": "Hybrid reviewed-cluster entropy",
+      "version": "7c40028",
+      "status": "evaluated",
+      "measurements": {
+        "consistency": {
+          "value": 19.6,
+          "unit": "percent",
+          "denominator": 9191,
+          "population": "eligible reviewed occurrences"
+        }
+      },
+      "coverage": {
+        "input_rows": 7223,
+        "candidate_pairs": 546,
+        "excluded_pairs": 318,
+        "pending_pairs": 0,
+        "reviewed_pairs": 546,
+        "token_occurrences": 84514,
+        "eligible_occurrences": 9191,
+        "eligible_clusters": 23
+      },
+      "warnings": [
+        "This score covers approved variation clusters only; it is not a claim about every Romanized Telugu token in the dataset."
+      ],
+      "details": {
+        "binding": {
+          "dataset": "648793e885a3fa858274cde76c07343779e57e259b81224783dcb2e527903316",
+          "sheet": "Sheet1",
+          "config": {
+            "text_column": "text",
+            "min_frequency": 2,
+            "min_token_length": 3,
+            "char_ngram_min": 2,
+            "char_ngram_max": 4,
+            "top_k_neighbors": 12,
+            "candidate_score_floor": 0.3,
+            "use_fasttext": false,
+            "fasttext_vector_size": 50,
+            "fasttext_window": 5,
+            "fasttext_epochs": 30,
+            "random_seed": 42,
+            "min_cluster_occurrences": 5,
+            "english_zipf_threshold": 3.5,
+            "english_pair_edit_threshold": 0.72
+          },
+          "wordfreq": "3.1.1",
+          "method": "7c40028"
+        },
+        "review_id": "e14d6c807830c8ae77ea2890c15ec8921f2154b6c2e244ccbd6975d686420962",
+        "english_filter": "wordfreq_zipf_en",
+        "review_sha256": "685bc4b2d8fbecb7bd45f2559d009fee16b2b79a32e7227188383a4efeed0e59",
+        "decisions": {
+          "no": 494,
+          "yes": 51,
+          "unsure": 1
+        },
+        "scoring": {
+          "status": "calculated_on_approved_clusters",
+          "approved_clusters": 23,
+          "eligible_clusters": 23,
+          "eligible_occurrences": 9191,
+          "dataset_consistency_pct": 19.6,
+          "aggregation_note": "Frequency-weighted mean of normalized-entropy consistency across human-approved clusters meeting the minimum occurrence threshold.",
+          "coverage_note": "This score covers approved variation clusters only; it is not a claim about every Romanized Telugu token in the dataset."
+        },
+        "evidence_protocol": "V1 reviewed pair entropy"
+      },
+      "reports": [
+        "M02/clusters.csv",
+        "M02/excluded.csv",
+        "M02/review.csv",
+        "M02/scores.csv",
+        "M02/vocabulary.csv"
+      ]
+    },
+    "M01": {
+      "metric": "M01",
+      "method": "IndicLID",
+      "version": "V5",
+      "status": "blocked",
+      "measurements": {},
+      "coverage": {
+        "input_rows": 7223,
+        "sample_rows": 32,
+        "sampling": "first rows in source order"
+      },
+      "warnings": [
+        "FileNotFoundError: Missing IndicLID Python 3.12 interpreter"
+      ],
+      "details": {},
+      "reports": []
+    },
+    "M05": {
+      "metric": "M05",
+      "method": "Domain representativeness",
+      "version": "3.1B",
+      "status": "evaluated",
+      "measurements": {
+        "ndds": {
+          "value": 75.67555678553983,
+          "unit": "percent",
+          "denominator": 7223,
+          "population": "primary records"
+        },
+        "hhi": {
+          "value": 0.33226406968417704,
+          "unit": "index",
+          "denominator": 7223,
+          "population": "primary records"
+        },
+        "dci": {
+          "value": 33.226406968417706,
+          "unit": "percent",
+          "denominator": 7223,
+          "population": "primary records"
+        },
+        "dda": {
+          "value": 60.291529044124914,
+          "unit": "percent",
+          "denominator": 7223,
+          "population": "primary records"
+        },
+        "equal_share": {
+          "value": 14.285714285714286,
+          "unit": "percent",
+          "denominator": 7223,
+          "population": "primary records"
+        },
+        "entropy": {
+          "value": 1.472578339843936,
+          "unit": "nats",
+          "denominator": 7223,
+          "population": "primary records"
+        }
+      },
+      "coverage": {
+        "input_rows": 7223,
+        "label_source": "existing",
+        "evaluated_rows": 7223,
+        "primary_rows": 7223,
+        "missing_labels": 0,
+        "inference_coverage_pct": null
+      },
+      "warnings": [],
+      "details": {
+        "primary_source": "original labels",
+        "domain_column": "topic",
+        "label_source": "existing",
+        "domains": [
+          "Cricket & Sports",
+          "Education & Students",
+          "General",
+          "Movies & Entertainment",
+          "Multiple topics",
+          "Politics & Current Affairs",
+          "Technology & AI"
+        ],
+        "target": null,
+        "dominant": "General",
+        "distribution": [
+          {
+            "domain": "General",
+            "record_count": 3900,
+            "percentage": 53.99418524158936
+          },
+          {
+            "domain": "Movies & Entertainment",
+            "record_count": 778,
+            "percentage": 10.771147722552955
+          },
+          {
+            "domain": "Education & Students",
+            "record_count": 761,
+            "percentage": 10.535788453551156
+          },
+          {
+            "domain": "Cricket & Sports",
+            "record_count": 698,
+            "percentage": 9.663574691956251
+          },
+          {
+            "domain": "Technology & AI",
+            "record_count": 467,
+            "percentage": 6.465457566108265
+          },
+          {
+            "domain": "Politics & Current Affairs",
+            "record_count": 457,
+            "percentage": 6.327010937283677
+          },
+          {
+            "domain": "Multiple topics",
+            "record_count": 162,
+            "percentage": 2.2428353869583275
+          }
+        ],
+        "interpretation": "Equal shares describe uniformity, not universal dataset quality."
+      },
+      "reports": [
+        "M05/distribution.csv",
+        "M05/records.csv"
+      ]
+    }
+  },
+  "status": "partial",
+  "record_index": "records.csv",
+  "finished": "2026-12-13T12:12:14.652931+00:00",
+  "master_score": {
+    "state": "partial",
+    "mqs": null,
+    "known_points": 61.27903516544372,
+    "weight_coverage": 0.9,
+    "unresolved_weight": 0.1,
+    "completion_range": [
+      61.27903516544372,
+      71.27903516544373
+    ],
+    "components": {
+      "M01": {
+        "status": "blocked",
+        "version": "V5",
+        "score": null,
+        "effective_weight": 0.1,
+        "contribution": null,
+        "flags": [],
+        "coverage": {
+          "input_rows": 7223,
+          "sample_rows": 32,
+          "sampling": "first rows in source order"
+        },
+        "warnings": [
+          "FileNotFoundError: Missing IndicLID Python 3.12 interpreter"
+        ],
+        "measurements": {},
+        "provenance": {},
+        "reason": "blocked"
+      },
+      "M02": {
+        "status": "evaluated",
+        "version": "7c40028",
+        "score": 19.6,
+        "effective_weight": 0.15,
+        "contribution": 2.94,
+        "flags": [],
+        "coverage": {
+          "input_rows": 7223,
+          "candidate_pairs": 546,
+          "excluded_pairs": 318,
+          "pending_pairs": 0,
+          "reviewed_pairs": 546,
+          "token_occurrences": 84514,
+          "eligible_occurrences": 9191,
+          "eligible_clusters": 23
+        },
+        "warnings": [
+          "This score covers approved variation clusters only; it is not a claim about every Romanized Telugu token in the dataset."
+        ],
+        "measurements": {
+          "consistency": {
+            "value": 19.6,
+            "unit": "percent",
+            "denominator": 9191,
+            "population": "eligible reviewed occurrences"
+          }
+        },
+        "provenance": {
+          "review_id": "e14d6c807830c8ae77ea2890c15ec8921f2154b6c2e244ccbd6975d686420962",
+          "review_sha256": "685bc4b2d8fbecb7bd45f2559d009fee16b2b79a32e7227188383a4efeed0e59",
+          "evidence_protocol": "V1 reviewed pair entropy",
+          "method": "Hybrid reviewed-cluster entropy"
+        },
+        "denominator": 9191
+      },
+      "M03": {
+        "status": "evaluated",
+        "version": "V1",
+        "score": 90.79,
+        "effective_weight": 0.3,
+        "contribution": 27.237000000000002,
+        "flags": [],
+        "coverage": {
+          "input_rows": 7223,
+          "evaluated_rows": 7223,
+          "empty_rows": 0
+        },
+        "warnings": [],
+        "measurements": {
+          "naturalness": {
+            "value": 90.79,
+            "unit": "percent",
+            "denominator": 7223,
+            "population": "nonblank records"
+          },
+          "language_identification_coverage": {
+            "value": 77.02,
+            "unit": "percent",
+            "denominator": 7223,
+            "population": "nonblank records"
+          },
+          "switching_stability": {
+            "value": 77.17,
+            "unit": "percent",
+            "denominator": 7223,
+            "population": "nonblank records"
+          },
+          "script_compatibility": {
+            "value": 99.99,
+            "unit": "percent",
+            "denominator": 7223,
+            "population": "nonblank records"
+          },
+          "repetition": {
+            "value": 99.98,
+            "unit": "percent",
+            "denominator": 7223,
+            "population": "nonblank records"
+          },
+          "text_structure": {
+            "value": 99.77,
+            "unit": "percent",
+            "denominator": 7223,
+            "population": "nonblank records"
+          }
+        },
+        "provenance": {
+          "limitations": [
+            "This is a heuristic evaluation, not a human-validated measure of linguistic naturalness.",
+            "Romanized Telugu and English vocabulary coverage is incomplete.",
+            "Semantic coherence and grammatical correctness are not directly evaluated.",
+            "Switching stability is a simplified indicator and does not establish whether a language switch is linguistically natural.",
+            "Script compatibility evaluates mixed-script characters within individual whitespace-delimited tokens, not language switching between words.",
+            "Component weights and quality-tier thresholds are provisional design choices."
+          ]
+        },
+        "denominator": 7223
+      },
+      "M04": {
+        "status": "evaluated",
+        "version": "02aface",
+        "score": 100.0,
+        "effective_weight": 0.1,
+        "contribution": 10.0,
+        "flags": [],
+        "coverage": {
+          "input_rows": 7223,
+          "evaluated_rows": 7223,
+          "columns": 2,
+          "complete_rows": 7223
+        },
+        "warnings": [],
+        "measurements": {
+          "availability": {
+            "value": 100.0,
+            "unit": "percent",
+            "denominator": 2,
+            "population": "annotation columns"
+          }
+        },
+        "provenance": {
+          "annotation_columns": [
+            "sentiment",
+            "topic"
+          ]
+        },
+        "denominator": 2
+      },
+      "M05": {
+        "status": "evaluated",
+        "version": "3.1B",
+        "score": 60.291529044124914,
+        "effective_weight": 0.35,
+        "contribution": 21.10203516544372,
+        "flags": [],
+        "coverage": {
+          "input_rows": 7223,
+          "label_source": "existing",
+          "evaluated_rows": 7223,
+          "primary_rows": 7223,
+          "missing_labels": 0,
+          "inference_coverage_pct": null
+        },
+        "warnings": [],
+        "measurements": {
+          "ndds": {
+            "value": 75.67555678553983,
+            "unit": "percent",
+            "denominator": 7223,
+            "population": "primary records"
+          },
+          "hhi": {
+            "value": 0.33226406968417704,
+            "unit": "index",
+            "denominator": 7223,
+            "population": "primary records"
+          },
+          "dci": {
+            "value": 33.226406968417706,
+            "unit": "percent",
+            "denominator": 7223,
+            "population": "primary records"
+          },
+          "dda": {
+            "value": 60.291529044124914,
+            "unit": "percent",
+            "denominator": 7223,
+            "population": "primary records"
+          },
+          "equal_share": {
+            "value": 14.285714285714286,
+            "unit": "percent",
+            "denominator": 7223,
+            "population": "primary records"
+          },
+          "entropy": {
+            "value": 1.472578339843936,
+            "unit": "nats",
+            "denominator": 7223,
+            "population": "primary records"
+          }
+        },
+        "provenance": {
+          "label_source": "existing",
+          "domain_column": "topic",
+          "domains": [
+            "Cricket & Sports",
+            "Education & Students",
+            "General",
+            "Movies & Entertainment",
+            "Multiple topics",
+            "Politics & Current Affairs",
+            "Technology & AI"
+          ]
+        },
+        "domain_counts": {
+          "General": 3900,
+          "Movies & Entertainment": 778,
+          "Education & Students": 761,
+          "Cricket & Sports": 698,
+          "Technology & AI": 467,
+          "Politics & Current Affairs": 457,
+          "Multiple topics": 162
+        },
+        "aligned_counts": {
+          "Cricket & Sports": 698,
+          "Education & Students": 761,
+          "General": 3900,
+          "Movies & Entertainment": 778,
+          "Multiple topics": 162,
+          "Politics & Current Affairs": 457,
+          "Technology & AI": 467
+        },
+        "denominator": 7223
+      }
+    },
+    "mode": "exploratory",
+    "run_id": "c2ecb25002704cd5b0c15d766837817a",
+    "scoring_policy": "exploratory-conditional-v1",
+    "dataset": {
+      "name": "TelCo-QA-Dataset.xlsx",
+      "sha256": "648793e885a3fa858274cde76c07343779e57e259b81224783dcb2e527903316",
+      "sheet": "Sheet1",
+      "rows": 7223,
+      "columns": [
+        "id",
+        "text",
+        "sentiment",
+        "source",
+        "topic",
+        "script"
+      ],
+      "profile": {
+        "total_records": 7223,
+        "columns": [
+          "id",
+          "text",
+          "sentiment",
+          "source",
+          "topic",
+          "script"
+        ],
+        "column_count": 6,
+        "text_column": "text",
+        "empty_text_count": 0,
+        "valid_text_count": 7223,
+        "unique_nonblank_text_count": 6421,
+        "duplicate_text_count": 802,
+        "duplicate_rate": 0.11103419631731967,
+        "suggestions": {
+          "text": [
+            "text"
+          ],
+          "source_id": [
+            "id"
+          ],
+          "script": [
+            "script"
+          ],
+          "annotations": [
+            "sentiment",
+            "topic"
+          ],
+          "domain": [
+            "topic"
+          ]
+        }
+      }
+    },
+    "config": {
+      "text": "text",
+      "source_id": "id",
+      "script": "script",
+      "annotations": [
+        "sentiment",
+        "topic"
+      ],
+      "domain": "topic",
+      "target": null,
+      "review": "transliteration_candidates_reviewed.csv",
+      "model_limit": 32,
+      "indic_python": null,
+      "ftn": null,
+      "ftr": null,
+      "yama_path": null,
+      "domain_mode": "existing",
+      "m02_version": "v1",
+      "m02_limit": 0,
+      "m02_batch_size": 32,
+      "full": false
+    },
+    "runtime": {
+      "python": "3.13.15",
+      "pandas": "2.3.3",
+      "numpy": "2.5.3",
+      "openpyxl": "3.1.5",
+      "scikit-learn": "1.10.0",
+      "wordfreq": "3.1.1",
+      "rapidfuzz": "3.14.7"
+    },
+    "specification": "docs/MASTER_SCORE_SPECIFICATION.md",
+    "profile": {
+      "rubric_version": "0.1",
+      "weights": {
+        "M01": 10,
+        "M02": 15,
+        "M03": 30,
+        "M04": 10,
+        "M05": 35
+      },
+      "exclusions": {},
+      "evidence": {},
+      "domain": {
+        "source": "existing",
+        "reference": {
+          "Cricket & Sports": 0.14285714285714285,
+          "Education & Students": 0.14285714285714285,
+          "General": 0.14285714285714285,
+          "Movies & Entertainment": 0.14285714285714285,
+          "Multiple topics": 0.14285714285714285,
+          "Politics & Current Affairs": 0.14285714285714285,
+          "Technology & AI": 0.14285714285714285
+        },
+        "provenance": "Explicit equal allocation across selected taxonomy"
+      },
+      "purpose": "Exploratory equal representation"
+    },
+    "profile_id": "c8142076cab259b9b32fc4df7508e60e9c322ed1bc6c167f33d51c631f4a9c3a",
+    "conflicting_exclusions": [],
+    "applicable": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05"
+    ],
+    "unresolved": [
+      "M01"
+    ]
+  }
+}

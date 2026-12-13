@@ -1,0 +1,16 @@
+{
+  "alignment_skips": 0,
+  "tags": {
+    "en": 130620,
+    "univ": 70971,
+    "te": 160286,
+    "ne": 14709
+  },
+  "tokens": 290906,
+  "cluster_bootstrap_percentiles": [
+    90.62301649755268,
+    90.95063835155884
+  ],
+  "deduplicated_mean": 90.78606291854852,
+  "CMI_defined": 7222
+}
